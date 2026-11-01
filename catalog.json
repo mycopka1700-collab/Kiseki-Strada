@@ -43,6 +43,20 @@
       "image": "https://github.com/mycopka1700-collab/Kiseki-Strada/releases/download/Audi-TT-1-gen-225-Quattro-Bezdar-v1.4/Audi_TT_1-gen_225_Quattro_Bezdar-1.4-preview.jpg"
     },
     {
+      "id": "Honda Prelude mlaf",
+      "folder": "Honda Prelude mlaf",
+      "name": "Honda Prelude MK5",
+      "version": "1.0",
+      "description": "Introduced on 7 November 1996, the fifth generation retained an FF layout with an independent front suspension and 63/37 weight distribution. Most fifth-generation Honda Preludes came with 16-inch (410&#160;mm) aluminum alloy wheels with all-season 205/50 R16 87V tires, featured the 11.1-inch front brakes like the 1996 VTEC model, and most Preludes also received a 5-lug hub (not the 4-lug wheel hub of older models). The Prelude was only available in three models for Canada and two models for the US (the Base and Type SH). All models came with 16-inch alloy wheels and a 200HP (203 PS) 2.2-liter DOHC VTEC 4-cylinder engine. The 2.0i and JDM Si trims came with 195/60 R15 steel wheel, and the JDM Xi came with 14-inch steel wheels. Unlike the North American market Preludes, JDM Preludes came with rear windscreen wipers, except for the Xi. Australian and JDM Preludes weigh less than American and European models: VTi-R manual weighs 1,268&#160;kg (2,795&#160;lb), autos weigh 1,298&#160;kg (2,862&#160;lb), and the ATTS weighs 1,308&#160;kg (2,884&#160;lb). The ATTS model received Honda&#39;s Active Torque Transfer System; the equivalent model was called the Type S in Japan, VTi-S in Europe, and Type SH (&quot;Super Handling&quot;) in North America. ATTS was designed to counteract the understeer inherent in a front-wheel drive car, but the Prelude&#39;s 63.1 percent front weight distribution was too much for the system to successfully mask.\n\nThe fifth-generation Prelude marked a return to the more square bodystyle of the third generation (1987–1991), in an attempt to curb slumping sales of the fourth-generation bodystyle. All models and trim packages stayed within the BB-chassis code (BB5-BB9) and housed either an H-series or F-Series engine:",
+      "changelog": "",
+      "size": 41390808,
+      "sha256": "32ec7754a59ec6f271c6775823e8ba560dc8558f20c2ff70066fe8f1d47a2c42",
+      "url": "https://github.com/mycopka1700-collab/Kiseki-Strada/releases/download/Honda-Prelude-mlaf-v1.0/Honda_Prelude_mlaf-1.0.7z",
+      "tag": "Honda-Prelude-mlaf-v1.0",
+      "updated": "2026-11-01T11:33:43+00:00",
+      "image": "https://github.com/mycopka1700-collab/Kiseki-Strada/releases/download/Honda-Prelude-mlaf-v1.0/Honda_Prelude_mlaf-1.0-preview.jpg"
+    },
+    {
       "id": "Jaguar F-Type R Passtuh",
       "folder": "Jaguar F-Type R Passtuh",
       "name": "Jaguar F-Type R",
