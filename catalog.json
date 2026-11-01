@@ -85,6 +85,20 @@
       "image": "https://github.com/mycopka1700-collab/Kiseki-Strada/releases/download/Mazda-RX-7-FC-3S-someone-v1.1/Mazda_RX-7_FC-3S_someone-1.1-preview.jpg"
     },
     {
+      "id": "Mitsubishi Lancer Evo III bezdar",
+      "folder": "Mitsubishi Lancer Evo III bezdar",
+      "name": "Mitsubishi Lancer Evolution III GSR",
+      "version": "1.0",
+      "description": "Features: \n\nExtra B - Interior light\n\nCredits: \n\nPlates - RiZe/C13/Drifty Joe\nPhysics - Raptor Jeezus\nBase model - GT7\nSound - Vilau\n\nSpecial thanks to everyone that provided help and insight!\n\n\nCSP Required",
+      "changelog": "",
+      "size": 58384785,
+      "sha256": "a4cf6bdaa096392be51be5bd2c1df8759a22bed84eaa87a92139252b4599d53e",
+      "url": "https://github.com/mycopka1700-collab/Kiseki-Strada/releases/download/Mitsubishi-Lancer-Evo-III-bezdar-v1.0/Mitsubishi_Lancer_Evo_III_bezdar-1.0.7z",
+      "tag": "Mitsubishi-Lancer-Evo-III-bezdar-v1.0",
+      "updated": "2026-11-01T16:30:25+00:00",
+      "image": "https://github.com/mycopka1700-collab/Kiseki-Strada/releases/download/Mitsubishi-Lancer-Evo-III-bezdar-v1.0/Mitsubishi_Lancer_Evo_III_bezdar-1.0-preview.jpg"
+    },
+    {
       "id": "Mitsubishi Lancer GSR 6 Goblin",
       "folder": "Mitsubishi Lancer GSR 6 Goblin",
       "name": "Mitsubishi Lancer GSR VI",
